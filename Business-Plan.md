@@ -1,4 +1,5 @@
 A) Company Name: Gowogle
+
 B) Long Term Vision Statement: 
 - We have set a few goals for ourselves but there are three that are our top priority. Those three goals are company expansion, steady increase in revenue and strengthening the gaming market. We want to open 20 more stores across the United States in the next 5 years. We also want to have $1 million dollars in profit after 5 years. We will dedicate ourselves to making sure we provide jobs, expand our market, and inspire people worldwide.
 
