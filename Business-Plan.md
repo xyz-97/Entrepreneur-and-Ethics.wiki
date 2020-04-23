@@ -15,25 +15,45 @@ E)Strategy
 -In order go meet our top priorities in the time frame we have set, we have done some early strategizing to accomplish them.First and foremost, we will seek funding from multiple different sources. While we are securing funds, we will develop a survey to gauge our targeted audience satisfactions and dissatisfactions with the current market. After we have established all the funding we need and finished our research, we will begin construction, advertising, website development and manufacturing. We will compare our results to the goals we set for ourselves. Whether or not we met them or not, we will compare our method of operations to other competing companies who performed better than us. We will also use consumer feedback from our website to adjust our operations to better meet consumer expectations. Using the profits we made, we will continue to build more stores and to advertise our business. Our business will go public with an IPO to boost our funding and popularity. With that extra funding, we will make our own line of video games that are exclusive to our gaming console and dive into virtual reality gaming
 
 •	1st year: Promote our business 
+
 o	Raise $1 million in funding
+
 o	Create Twitter, Instagram and Facebook accounts to advertise 
+
 o	Build our first store
+
 •	2nd year: Reach $250,000 in profits
+
 o	Sell 1000 videos game by the end of the year
+
 o	Sell 150 gaming consoles by the end of the year
+
 o	Sell 500 gaming accessories by the end of the year
+
 o	Build 4 more stores in the state 
+
 •	3rd year: Reach $500,000 in profits
+
 o	Sell 1750 videos game by the end of the year
+
 o	Sell 250 gaming consoles by the end of the year
+
 o	Sell 1000 gaming accessories by the end of the year
+
 •	4th year: Begin expansion
+
 o	Sell 3000 videos game by the end of the year
+
 o	Sell 500 gaming consoles by the end of the year
+
 o	Sell 2000 gaming accessories by the end of the year
+
 o	Build 5 more stores across our national region
+
 o	Go public with an IPO and sell 100,000 shares at $10
+
 o	Create our first exclusive video game
+
 o	Create our first virtual reality gaming hardware product
 
 •	5th year: Reach $1 million in profits
