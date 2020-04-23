@@ -1,0 +1,5 @@
+A) Core Values: We want to be thought of a creative, and innovative company where we provide service and satisfaction for our peers. My core values consist of quality, kindness, fairness, and a learning and growing environment. I like to keep professionalism and seriousness when necessary. I also value honesty, responsibility, and excellence.
+
+B) Motivation: We love to provide peers with happiness through what they love doing. We are based on gaming, and we want to be able to provide what gamers desire, fun. We also appreciate feedback and critique from other people to keep a growing atmosphere. New ideas, concepts, and thoughts most often come from voices, and we appreciate your ideas. We are motivated by what our peers are interested, and what you want. A quality company listens to their players and peers, and we listen to what is said.
+
+C) Summary: Fair, fun, think, learn, grow, honest
