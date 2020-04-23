@@ -57,10 +57,15 @@ o	Create our first exclusive video game
 o	Create our first virtual reality gaming hardware product
 
 •	5th year: Reach $1 million in profits
+
 o	Sell 5000 videos game by the end of the year
+
 o	Sell 1250 gaming consoles by the end of the year
+
 o	Sell 3500 gaming accessories by the end of the year
+
 o	Build 10 more stores across the nation
+
 o	Finish development of an upgraded version of our gaming console
 
 - We will differentiate ourselves by pushing for the advancement of virtual reality gaming.
