@@ -9,3 +9,5 @@ A) Experimentation
 4th Experiment:  We will obtain more funding through an IPO. By going public it will give us the necessary funding to invest in research on virtual reality gaming and to build more stores across our region. Regarding our first exclusive video game, we intend to hold competitions and expos that will bring together people who want to create videos games.
 
 B) Priorities
+
+The experiment with the highest priority would be the website we create to stay in touch with our customers. We will dedicate ourselves to ensuring that our customers are pleased with our service and can have the most fun and excitement possible using our product.
