@@ -71,3 +71,5 @@ o	Finish development of an upgraded version of our gaming console
 - We will differentiate ourselves by pushing for the advancement of virtual reality gaming.
  
 F) Slogan
+
+Be gowogley
