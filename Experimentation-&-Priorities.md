@@ -1,4 +1,5 @@
 A) Experimentation
+
 1st Experiment: One way we plan to advertise our business is through social media. We will create accounts on Twitter, Instagram and Facebook to promote our product and to conduct surveys to make the public aware our business. We will use the positive feedback from surveys and advertisements to convince investors that our startup is one that will succeed.
 
 2nd Experiment: Establish a partnership with retail stores to sell our store brand clothing and accessories. Creating a website should also increase accessibility to our product, so that should increase our sales as well.
