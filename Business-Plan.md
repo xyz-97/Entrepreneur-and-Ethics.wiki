@@ -32,13 +32,13 @@ o	Sell 500 gaming accessories by the end of the year
 
 o	Build 4 more stores in the state 
 
-•	3rd year: Reach $500,000 in profits
+•	Objective 3: Improve store ratings and customer satisfaction
 
-o	Sell 1750 videos game by the end of the year
+o	Make changes according to customer feedback
 
-o	Sell 250 gaming consoles by the end of the year
+o	Create website service to speak with consumers
 
-o	Sell 1000 gaming accessories by the end of the year
+o	Improve response speed with consumer help
 
 •	4th year: Begin expansion
 
