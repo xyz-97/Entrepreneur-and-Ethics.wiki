@@ -10,11 +10,15 @@ B) Long Term Vision Statement:
 C)External opportunities that exist
 
 D)Teams
+![dragonlai](https://user-images.githubusercontent.com/59841976/80328750-19ee3400-87f5-11ea-9542-b4748992d1ff.PNG)
 
 Dragon Lai is currently a 2nd year student at Cal State East Bay University. He is currently working in Palo Alto when he is not in school. He is a computer science major, and is interested in topics relating with computers. He is co-operative when it comes to needing to work in teams, willing to learn, responsible, honest and hard working.
 
+![johnberge](https://user-images.githubusercontent.com/59841976/80328843-69ccfb00-87f5-11ea-914c-a13626444467.PNG)
+
 John Berge is an IT professional at Milestone Technologies, Inc. and is currently in his senior year at California State University East Bay. He received his Associates Degree in Arts in Human Development Studies from Ohlone College in Fremont, California. John has over five years of experience in the fields of IT and Data Science. He is knowledgeable in multiple computing languages including Java, C++, and Python. In addition to his career in Computer Science, John has a professional background in Digital Media. 
 
+![victormaravilla](https://user-images.githubusercontent.com/59841976/80328786-38ecc600-87f5-11ea-8208-7837d0328ad8.PNG)
 
 Victor Maravilla is a college student at California State University East Bay. He is currently majoring in Computer Science. He wishes to work for and contribute to the gaming industry as he continuous to work for Gowogle. He is an organizer and efficient team member when it comes to working on projects. He is willing to cooperate with others and is productive when he needs to be. He is also willing to learn new things and improve his skills as he keeps work for the Gowogle company. 
 
