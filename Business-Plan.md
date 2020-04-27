@@ -10,6 +10,7 @@ B) Long Term Vision Statement:
 C)External opportunities that exist
 
 D)Teams
+
 ![dragonlai](https://user-images.githubusercontent.com/59841976/80328750-19ee3400-87f5-11ea-9542-b4748992d1ff.PNG)
 
 Dragon Lai is currently a 2nd year student at Cal State East Bay University. He is currently working in Palo Alto when he is not in school. He is a computer science major, and is interested in topics relating with computers. He is co-operative when it comes to needing to work in teams, willing to learn, responsible, honest and hard working.
