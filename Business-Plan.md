@@ -23,7 +23,7 @@ John Berge is an IT professional at Milestone Technologies, Inc. and is currentl
 
 Victor Maravilla is a college student at California State University East Bay. He is currently majoring in Computer Science. He wishes to work for and contribute to the gaming industry as he continuous to work for Gowogle. He is an organizer and efficient team member when it comes to working on projects. He is willing to cooperate with others and is productive when he needs to be. He is also willing to learn new things and improve his skills as he keeps work for the Gowogle company. 
 
-
+![benjaminbell](https://user-images.githubusercontent.com/59841976/80329960-b9f98c80-87f8-11ea-8b5a-5cb5c5761d72.PNG)
 
 Benjamin Bell is currently a junior at California State East Bay. He is majoring in computer science and will continue learning about computer graphics and gaming programming to assist in the development in Gowogle's gaming console and video games. Benjamin is known for his determination, creativity, efficiency and kind disposition. He is a newcomer to the gaming industry with a promising future.
 
