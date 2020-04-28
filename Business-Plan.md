@@ -9,6 +9,8 @@ B) Long Term Vision Statement:
 
 C) External opportunities that exist
 
+Gowogle can capitalize on the growing gaming industry; new games are constantly created and worked on to give players different content as competitors grow. The battle between gaming companies to develop a new game concept has not stopped and Gowogle will take part in that. Gowogle is a starting company so there’s not a well recognized image of our company, so we’ll work hard to produce a game with good customer service support (a concept that most gaming companies lack).
+
 D) Teams
 
 ![dragonlai](https://user-images.githubusercontent.com/59841976/80328750-19ee3400-87f5-11ea-9542-b4748992d1ff.PNG)
@@ -18,6 +20,8 @@ Dragon Lai is currently a 2nd year student at Cal State East Bay University. He 
 ![johnberge](https://user-images.githubusercontent.com/59841976/80328843-69ccfb00-87f5-11ea-914c-a13626444467.PNG)
 
 John Berge is an IT professional at Milestone Technologies, Inc. and is currently in his senior year at California State University East Bay. He received his Associates Degree in Arts in Human Development Studies from Ohlone College in Fremont, California. John has over five years of experience in the fields of IT and Data Science. He is knowledgeable in multiple computing languages including Java, C++, and Python. In addition to his career in Computer Science, John has a professional background in Digital Media. 
+
+
 
 ![victormaravilla](https://user-images.githubusercontent.com/59841976/80328786-38ecc600-87f5-11ea-8208-7837d0328ad8.PNG)
 
@@ -88,4 +92,4 @@ o	Finish development of an upgraded version of our gaming console
  
 F) Slogan
 
-Be gowogley
+Breaking Through the Gaming Industry
