@@ -21,6 +21,9 @@ Dragon Lai is currently a 2nd year student at Cal State East Bay University. He 
 
 John Berge is an IT professional at Milestone Technologies, Inc. and is currently in his senior year at California State University East Bay. He received his Associates Degree in Arts in Human Development Studies from Ohlone College in Fremont, California. John has over five years of experience in the fields of IT and Data Science. He is knowledgeable in multiple computing languages including Java, C++, and Python. In addition to his career in Computer Science, John has a professional background in Digital Media. 
 
+![tiffany](https://user-images.githubusercontent.com/59841976/80437335-32725300-88b6-11ea-9df8-96bd81a234ea.PNG)
+
+Tiffany is currently a freshman majoring in Computer Science at Cal State East Bay. Her first exposure to comp sci was in high school but gaining hands on experience in comp sci classes at East Bay has shown her the numerable career paths that she can pursue as a computer scientist. Her goal is to become a software engineer but that may change in the course of the next three years.
 
 
 ![victormaravilla](https://user-images.githubusercontent.com/59841976/80328786-38ecc600-87f5-11ea-8208-7837d0328ad8.PNG)
